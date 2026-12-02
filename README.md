@@ -8,6 +8,15 @@ README and the tarball are both generated from u27.
 
 ## Bootstrap (fresh OS)
 
+Fresh Arch Linux? [`alx`](https://github.com/mdrv/alx) runs the whole
+post-install checklist first and installs u27 as one of its tasks:
+
+```sh
+curl -fsSL https://mdrv.github.io/alx/alx.sh | sh
+```
+
+Only u27, by hand:
+
 ```sh
 sudo pacman -S --needed just prek curl
 sudo install -d -o "$USER" /g && cd /g
